@@ -1,16 +1,42 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Smart Food Waste Management System
 
-Currently, two official plugins are available:
+## About the Project
+A beginner-level web application designed to reduce food waste by connecting restaurants with NGOs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Problem Statement
+Restaurants often have surplus edible food that goes to waste, while NGOs need food to support underprivileged communities.
 
-## React Compiler
+## MVP Features
+1. Restaurants can list surplus food.
+2. NGOs can view available food.
+3. NGOs can request food pickup.
+4. Restaurants can record non-edible food waste for composting.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Target Users
+- Restaurants
+- NGOs
 
-## Expanding the ESLint configuration
+## Tech Stack
+- React.js
+- Vite
+- CSS
+- JavaScript
+- Local Storage (temporary demo storage)
+- Firebase (planned)
+- Git and GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Current Project Status
+- Frontend dashboards created for Restaurants and NGOs.
+- Food listing functionality implemented.
+- NGO pickup request functionality implemented.
+- Restaurant approval and rejection functionality implemented.
+- Compost records functionality implemented.
+- Data is currently stored in browser Local Storage.
+- Firebase integration is planned.
+
+## Future Improvements
+- Firebase Authentication
+- Cloud Firestore database
+- Secure role-based access
+- Deployment
